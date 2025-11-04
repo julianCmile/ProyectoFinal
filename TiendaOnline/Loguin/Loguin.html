@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Iniciar Sesión - VECYG Shop</title>
+    <link rel="stylesheet" href="Loguin.css" />
+  </head>
+  <body>
+    <div class="page">
+      <!-- contenedor para layout vertical -->
+      <!-- HEADER -->
+      <header>
+        <h1>VECYG Shop</h1>
+        <nav>
+          <ul>
+            <li><a href="../Inicio/Inicio.html">Inicio</a></li>
+            <li>
+              <a href="../SobreNosotros/SobreNosotros.html">Sobre Nosotros</a>
+            </li>
+            <li><a href="../Productos/Productos.html">Productos</a></li>
+            <li><a href="../Loguin/Loguin.html">Iniciar Sesión</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- MAIN: ocupable para que el footer quede abajo -->
+      <main class="content">
+        <section class="login-container">
+          <h2>Inicia sesión</h2>
+          <form id="loginForm">
+            <input
+              type="email"
+              id="email"
+              placeholder="Correo electrónico"
+              required
+            />
+            <input
+              type="password"
+              id="password"
+              placeholder="Contraseña"
+              required
+            />
+            <button type="submit">Entrar</button>
+          </form>
+          <p>¿No tienes cuenta? <a href="Register.html">Regístrate aquí</a></p>
+        </section>
+      </main>
+
+      <!-- FOOTER -->
+      <footer>
+        &copy; 2025 VECYG Shop. Todos los derechos reservados.<br />
+        Camilla, Endris, Vallery, Guillermo, Johay
+      </footer>
+    </div>
+  </body>
+</html>

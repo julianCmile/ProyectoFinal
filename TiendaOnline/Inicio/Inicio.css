@@ -1,0 +1,115 @@
+/* Estilos generales del documento: reinicia márgenes, usa una fuente base y mantiene el diseño consistente */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Estilos básicos del cuerpo: fondo blanco y sin desplazamiento horizontal */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+/* Encabezado fijo con el menú principal de navegación */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ff4b7b;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 20;
+}
+
+/* Estilo del título principal dentro del encabezado */
+header h1 {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+/* Estructura de la lista del menú de navegación */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+/* Estilos de los enlaces del menú */
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+/* Efecto visual al pasar el cursor sobre los enlaces del menú */
+nav ul li a:hover {
+  color: #ffcede;
+}
+
+/* Sección principal con la imagen de fondo que cubre toda la pantalla */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url(../imagenes/Fondo.png) no-repeat center center;
+  background-size: cover;
+}
+
+/* Capa semitransparente para oscurecer la imagen de fondo */
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* Contenedor del texto de bienvenida centrado sobre la imagen */
+.welcome-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 10;
+  max-width: 90%;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* Título del texto de bienvenida */
+.welcome-text h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Párrafo del texto de bienvenida */
+.welcome-text p {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* Pie de página al final de la página con color institucional */
+footer {
+  background-color: #ff4b7b;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 14px;
+  line-height: 1.6;
+  width: 100%;
+  position: relative;
+  bottom: 0;
+}
